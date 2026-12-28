@@ -1,2 +1,29 @@
-# MorphClock
-Expressive Material 3 clock app with morphing shapes &amp; themes. Built with Kotlin &amp; Jetpack Compose in Termux.
+# ⏰ MorphClock
+
+![Kotlin](https://shields.io)
+![Jetpack Compose](https://shields.io)
+![Material 3](https://shields.io)
+
+Минималистичные и выразительные часы в стиле **Material 3 Expressive**, полностью написанные и скомпилированные на смартфоне в **Termux**.
+
+---
+
+### ✨ Особенности
+* **Живой морфинг:** Плавная смена формы центрального циферблата (`Scalloped / Cookie shape`).
+* **Динамические темы:** Удобный плавающий переключатель цветовых палитр в один тап.
+* **Точность до секунды:** Крупная типографика часов и аккуратный индикатор секунд и даты.
+* **Лёгкий вес:** Всего ~7.5 МБ без рекламы и лишнего мусора.
+
+---
+
+### 📥 Скачать
+Забирай последнюю версию **`MorphClock.apk`** во вкладке [**Releases**](../../releases/latest).
+
+---
+
+### 🛠️ Стек разработки
+* **Язык:** Kotlin
+* **UI:** Jetpack Compose + Material You (3)
+* **Среда сборки:** Termux (прямо на Android!)
+
+*Made by **DEMYAN CORP***
