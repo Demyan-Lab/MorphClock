@@ -26,4 +26,4 @@
 * **UI:** Jetpack Compose + Material You (3)
 * **Среда сборки:** Termux (прямо на Android!)
 
-*Made by **DEMYAN CORP***
+*Powered by **Demyan & ✦Gemini** 🚀*
