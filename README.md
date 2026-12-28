@@ -1,5 +1,3 @@
-# ⏰ MorphClock
-
 ![Kotlin](https://shields.io)
 ![Jetpack Compose](https://shields.io)
 ![Material 3](https://shields.io)
